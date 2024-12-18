@@ -7,6 +7,6 @@
 # TP9
 [Lien vers le code du TP 9](https://github.com/Yolino/DEV-2-T201/blob/main/Fraction_test.py)
 
-![dev2](https://github.com/user-attachments/assets/c83faa68-519b-4577-922a-129ac43bf216)
+![tp7_9](https://github.com/user-attachments/assets/476c027f-751b-4808-bdd5-06cdfc61dd03)
 
 [Lien vers la vidéo TP 9](https://ephec-my.sharepoint.com/:v:/g/personal/he202353_students_ephec_be/ETFubu08UppDukl3AZAA9IgBF-WSgoeqLLs3re19vOMRuw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0IXIb8)
